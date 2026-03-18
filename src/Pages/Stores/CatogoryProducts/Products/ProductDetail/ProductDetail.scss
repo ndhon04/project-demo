@@ -1,0 +1,129 @@
+.ProductDetail {
+  width: 100%;
+  height: 85vh;
+  display: flex;
+  margin-bottom: 10px;
+}
+
+.product-img {
+  width: 50%;
+  height: 100%;
+}
+
+.product-img img {
+  min-width: 100%;
+  min-height: 100%;
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+}
+
+.product-detail-right {
+  width: 25%;
+  height: auto;
+}
+
+.product-detail-right h4 {
+  font-size: 2.3rem;
+  margin-top: 20px;
+  font-weight: 700;
+}
+.product-detail-right p:nth-child(2) {
+  margin-top: 20px;
+  font-size: 15px;
+  font-weight: 500;
+}
+
+.product-detail-right .product-color {
+  display: flex;
+}
+
+.product-detail-right .product-color span {
+  margin-right: 50px;
+}
+
+.product-detail-right .product-color .color {
+  width: 24px;
+  height: 24px;
+  clip-path: polygon(50% 9%, 87% 28%, 87% 71%, 50% 90%, 14% 71%, 14% 28%);
+  background: gray;
+  cursor: pointer;
+}
+
+.cart-btn .cart-btn-child1,
+.cart-btn-child2 {
+  width: 100%;
+  height: 50px;
+  text-transform: uppercase;
+}
+
+.cart-btn .cart-btn-child1 {
+  background: black;
+  color: white;
+  text-align: center;
+  margin: 20px 0;
+  border: 1px solid black;
+  overflow: hidden;
+  position: relative;
+  z-index: 1;
+    &:hover span{
+        transform: translateX(0);
+        transition: 0.5s;
+        color: black;
+        z-index: -1;
+    }
+    &:hover {
+      color: black; 
+  z-index: 1;
+    }
+}
+
+
+ .cart-btn-child1 span{
+   display: block;
+   width: 100%;
+   height: 100%;
+   background: white;
+   transform: translateX(-100%);
+   position: absolute;
+   top: 0;
+   left: 0;
+}
+
+
+.cart-btn .cart-btn-child2 {
+  background: white;
+  border: 1px solid;
+  overflow: hidden;
+  position: relative;
+  border: 1px solid black;
+  &:hover span{
+      left: 0;
+      transition: 0.5s;
+      z-index: -1;
+  }
+  &:hover{
+    color: white;
+    z-index: 1;
+  }
+}
+.cart-btn-child2 span{
+  display: block;
+  width: 100%;
+  height: 100%;
+  background: black;
+  position: absolute;
+  top: 0;
+  left: -100%;
+}
+
+.ProductDetail p{
+    margin-top: 20px;
+    font-size: 0.8rem;
+    color: var(--black);
+}
+
+.ProductDetail p strong{
+    font-size: 14px;
+    font-weight: 600;
+}

@@ -1,0 +1,32 @@
+.box-card a{
+    display: block;
+    width: 100%;
+    text-decoration: none;
+    color:  black;
+}
+
+.card-body {
+    text-align: center;
+}
+
+.card a > img{
+    min-width: 100%;
+    min-height: 100%;
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: cover;
+    &:hover{
+        box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
+        transition: 1s;
+    }
+}
+
+.card-body h5{
+   font-size: 1rem;
+   font-weight: 400;
+   margin-bottom: 1.3rem !important;
+}
+
+.card-body span{
+    font-weight: 400;
+}

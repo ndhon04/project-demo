@@ -1,0 +1,67 @@
+.navbar svg {
+    font-size: 30px;
+  }
+  
+  .banner {
+    width: 100%;
+    height: 40rem;
+    
+  }
+  video {
+    width: 100%;
+    height: 100vh;
+    object-fit: cover;
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: -999;
+  }
+  .content-header{
+      position: absolute;
+      top:23%;
+      left: 10%;
+      color: var(--white);
+      text-transform: uppercase;
+  }
+  .content-header h2{
+      padding: 0 0 0 5px;
+  }
+  .content-header h1{
+      font-size: 6rem;
+      line-height: 0.9;
+      width: 200px;
+      font-weight: 700;
+  }
+  
+  .banner .btn-dropDown{
+      position: relative;
+      width: 5rem;
+      height: 5rem;
+      margin-top: 2rem;
+      cursor: pointer;
+      clip-path: polygon(50% 5%, 91% 27%, 91% 73%, 50% 96%, 9% 73%, 9% 27%);
+    &:hover{
+          background: white;
+          transition: 0.5s;
+    }
+    &:hover .btn-icon2{
+        color: black;
+    }
+    }
+  .banner .btn-dropDown .btn-icon1{
+      transform: translate(-50%, -50%);
+      font-size: 5.5rem;
+      position: absolute;
+      top: 50%;
+      left: 50%;
+  }
+  
+  .banner .btn-dropDown .btn-icon2{
+      transform: translate(-50%, -50%);
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      font-size: 1.4rem;
+      animation: drop 1s linear infinite
+  }
+  

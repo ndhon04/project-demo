@@ -1,0 +1,150 @@
+.navbar {
+    background: var(--black);
+    width: 100%;
+    text-transform: uppercase;
+    position: fixed !important;
+    z-index: 100;
+    --bs-navbar-padding-y:1rem !important;
+     
+  }
+  .header{
+    width: 100%;
+    height: 13.4vh;
+  }
+  
+  .navbar a,
+  .navbar-text {
+    color: var(--white) !important;
+    font-size: 1.2rem;
+    margin-left: 26px;
+    font-weight: 100;
+    text-decoration: none;
+    z-index: 1;
+  }
+  
+  .navbar-text > .nav-link {
+    border: 1px solid gray;
+    padding: 8px;
+    border-radius: 5px;
+  }
+  .bd-icon {
+    border: 1px solid gray;
+    padding: 8px;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-right:20px;
+  }
+  
+  .bf {
+    position: relative;
+  }
+  
+  .bf::before {
+    content: "";
+    width: 0;
+    height: 1px;
+    background: var(--white);
+    position: absolute;
+    bottom: 0;
+    left: 0;
+  }
+  
+  .navbar > .container-fluid {
+    --bs-gutter-x: 8rem;
+  }
+  
+  .me-auto > .nav-item:hover .bf::before {
+    width: 100%;
+    transition: 1s;
+  }
+  
+  
+  .select-models{ 
+    display: none;
+    position: absolute;
+    top: 60%;
+    left: 0;
+    width: 100%;
+    height: 40vh;
+    text-transform: uppercase;
+    background: var(--black);
+    transition: 1s;
+    z-index: 0;
+  }
+  
+  .models{
+    &:hover .select-models{
+      display: block;
+}
+  }
+
+  .select-models > a{
+  display: block;
+  text-decoration: none;
+  margin: 0 0 1rem 16.3rem;
+      font-size: 0.9rem;
+      font-weight: 300;
+      opacity: 0.5;
+      color: white;
+  }
+  
+  .select-models > a:hover{
+    opacity: 1;
+  }
+  
+
+  .navbar-text >a{
+    font-size: 1.6rem;
+  }
+  
+  .list-group{
+    --bs-list-group-color: var(--white) !important;
+    --bs-list-group-bg: var(--black) !important;
+    --bs-list-group-border-color: none !important;
+      --bs-list-group-item-padding-x: 16.2rem !important;
+      --bs-list-group-item-padding-y:0.8rem !important;
+      --bs-list-group-border-radius:none !important;
+  }
+  
+  @keyframes drop {
+      0%{
+          top: 40%;
+      }
+      100%{
+  top:60%
+      }
+  }
+
+  .num{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: absolute;
+    top: 32%;
+    left: 95%;
+    font-size: 15px;
+    background: white;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    color: black;
+    font-weight: 600;
+  }
+
+  
+  @media screen and (max-width:37.5em){
+    .content-header h1{
+      font-size: 3rem;  
+    }
+    .content-header h2{
+      font-size: 1rem;
+    }
+    .navbar > .container-fluid {
+      --bs-gutter-x: 1rem;
+    }
+  
+    .nav-item:hover .bf::before {
+       width: 0;
+    }
+  }
+  
